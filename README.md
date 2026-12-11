@@ -1,5 +1,6 @@
 # casecell
 [code](https://github.com/bro732965-oss/casecell/blob/main/library.bin)
+[download]()
 CaseCell is a compact bytecode language designed for memory-constrained systems and direct hardware control. The instruction set is minimal, deterministic, and optimized for low-level operations.
 
 ### Instruction Table
