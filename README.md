@@ -1,6 +1,5 @@
 # casecell
-[code](https://github.com/bro732965-oss/casecell/blob/main/library.bin)
-[sponsored](https://boosty.to/ariona.sponsored/ref)
+
 CaseCell is a compact bytecode language designed for memory-constrained systems and direct hardware control. The instruction set is minimal, deterministic, and optimized for low-level operations.
 
 ### Instruction Table
@@ -28,3 +27,6 @@ CaseCell is a compact bytecode language designed for memory-constrained systems 
 *   **Minimal Footprint:** The entire instruction set fits within a few bytes, making it suitable for embedded systems with strict memory constraints.
 *   **Direct Hardware Control:** Ports and video memory are accessed directly, ensuring precise control over I/O operations.
 *   **No Dependencies:** The interpreter requires no external libraries or runtime environments.
+
+[code](https://github.com/bro732965-oss/casecell/blob/main/library.bin)
+[sponsored](https://boosty.to/ariona.sponsored/ref)
